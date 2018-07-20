@@ -18,5 +18,14 @@ https://ibm.box.com/s/rwk8udey2tcvn9nsapg3kewyc9vi5qwj
 This is an Hybrid Cloud Journey using IBM Watson conversation services APIs and REST APIs to deploy services on IBM LinuxONE.
 Work with a Cognitive application with IBM LinuxONE Systems
 Create your actions and deployment very simply : Talk & get it done with IBM LinuxONE systems !
-# Flow
+## Code Pattern Architecture Overview
 ![Code Pattern Architecture Overview](https://github.com/SebLL/AWAP/blob/master/Awap.jpg)
+# Flow
+Diagram to place here
+# Included Components
+* [IBM LinuxONE Systems](https://www.ibm.com/it-infrastructure/linuxone)
+* [IBM Z (Mainframe)](https://www.ibm.com/it-infrastructure/z)
+* [IBM Cloud Private](https://www.ibm.com/cloud/private)
+* [OpenStack](https://www.openstack.org/)
+* [Integration with VMWare vRealize Automation](https://www.ibm.com/blogs/systems/making-hybrid-cloud-easier-vmware-ibm-systems/)
+* [Watson Assistant](https://www.ibm.com/watson/ai-assistant/)
