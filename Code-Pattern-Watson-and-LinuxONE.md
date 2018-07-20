@@ -29,3 +29,10 @@ Diagram to place here
 * [OpenStack](https://www.openstack.org/)
 * [Integration with VMWare vRealize Automation](https://www.ibm.com/blogs/systems/making-hybrid-cloud-easier-vmware-ibm-systems/)
 * [Watson Assistant](https://www.ibm.com/watson/ai-assistant/)
+# Featured Technologies
+* Open source technologies : Docker, Kubernetes, Node.js, OpenStack
+* IBM Systems: IBM LinuxONE Systems, IBM Z
+* IBM Private Cloud (ICP) solution
+* Cognitive/AI technologies: Watson Assistant (Conversation Service)
+* Partner solution : IBM VMWare vRealize Automation (vRA)
+* Integration services: Rest APIs of OpenStack and vRA, IBM Secure Gateway services
