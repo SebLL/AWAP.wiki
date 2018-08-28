@@ -7,7 +7,7 @@ LinuxONE | Cognitive | Watson Conversation | Cloud | ICP | Microservices
 # Introduction
 A new way to work with IBM LinuxONE systems. Many of you heard about topics like Hybrid Cloud, IBM Cloud, Cognitive Systems with Watson but have you already seen it in action  ?! This asset will demonstrate the value/differentiation of Linux in such an environment.
 It is using REST APIs to deploy services through a simple conversation in human natural language to and IBM LinuxONE System.
-# Author
+# Authors
 By Sébastien LLaurency, Sylvain Carta and Yvon-Marie Avril
 # Code
 Link to github repo. here.
