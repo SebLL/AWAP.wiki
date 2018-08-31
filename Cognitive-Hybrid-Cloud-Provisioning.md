@@ -15,7 +15,7 @@ By Sébastien LLaurency, Sylvain Carta and Yvon-Marie Avril
 
 # Code
 Link to github repository:
-![Github repository]https://github.com/SebLL/AWAP
+![Github repository](https://github.com/SebLL/AWAP)
 
 # Video
 Here is a view of the robot Pepper interacting with the AWAP application and doing IaaS on IBM LinuxONE System
