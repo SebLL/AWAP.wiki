@@ -19,7 +19,7 @@ This is an Hybrid Cloud Journey using IBM Watson conversation services APIs and 
 Work with a Cognitive application with IBM LinuxONE Systems
 Create your actions and deployment very simply : Talk & get it done with IBM LinuxONE systems !
 ## Code Pattern Architecture Overview
-![Code Pattern Architecture Overview](https://github.com/SebLL/AWAP/blob/master/ArchitectureOverview.png)
+![Code Pattern Architecture Overview](https://github.com/SebLL/AWAP/blob/master/ArchitectureOverview.jpg)
 # Flow
 Diagram to place here
 # Included Components
